@@ -141,3 +141,7 @@ This project demonstrates practical implementation of Backend AI Engineering con
 ## Developer
 
 Built as a hands-on AI Engineering project to explore and implement end-to-end RAG applications using open-source technologies.
+
+## Application Screenshot
+
+![SmartDocs AI](screenshots/smartdocs-home.png)
