@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartDocs AI</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <h2>SmartDocs AI</h2>
+
+        <button id="new-chat-btn">+ New Chat</button>
+
+        <h3>Documents</h3>
+        <div id="document-list">
+            No documents uploaded
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h2>AI Document Assistant</h2>
+        </header>
+
+        <section class="chat-container">
+
+            <div id="welcome-screen">
+                <h1>Welcome to SmartDocs AI</h1>
+                <p>Upload your PDF and ask questions about it.</p>
+
+                <div class="suggestions">
+                    <button class="suggestion-card"
+                        data-question="What is this document about?">
+                        Summarize my document
+                    </button>
+
+                    <button class="suggestion-card"
+                        data-question="Explain the important concepts.">
+                        Explain important concepts
+                    </button>
+                </div>
+            </div>
+
+            <div id="chat-messages"></div>
+
+        </section>
+
+        <footer class="input-area">
+
+            <div class="upload-area">
+                <input
+                    type="file"
+                    id="pdf-upload"
+                    accept=".pdf,application/pdf"
+                    hidden
+                >
+
+                <button type="button" id="upload-btn">
+                    📎 Upload PDF
+                </button>
+
+                <span id="upload-status">No PDF selected</span>
+            </div>
+
+            <div class="question-area">
+                <textarea
+                    id="question-input"
+                    placeholder="Ask something about your documents..."
+                    rows="2"
+                ></textarea>
+
+                <button type="button" id="send-btn">
+                    Send
+                </button>
+            </div>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
